@@ -1,0 +1,8 @@
+# Python Terminal Netdiscover Tool
+# No external dependencies required - uses only standard library modules:
+# - subprocess (for running netdiscover command)
+# - sys (for system operations)
+# - re (for regular expressions)
+# - ipaddress (for IP validation)
+
+# All required modules are part of Python standard library
